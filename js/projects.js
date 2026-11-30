@@ -14,7 +14,7 @@ const portfolioProjects = [
     summary:
       "A model that classifies customers into good, standard, and poor credit risk profiles, built for a lending scenario where manual credit assessment was slow and inconsistent.",
     tools: ["Python", "pandas", "scikit-learn", "category_encoders", "seaborn"],
-    repoUrl: "https://github.com/floraphiri/credit-risk-classification",
+    repoUrl: "https://github.com/FloraP277/Machine-Learning",
     snippet: {
       filename: "credit_risk_model.py",
       code: [
@@ -41,7 +41,7 @@ const portfolioProjects = [
     summary:
       "A Keras neural network trained on the Pima Indians Diabetes dataset to predict whether a patient has diabetes from diagnostic measurements.",
     tools: ["Python", "Keras", "scikit-learn", "StandardScaler"],
-    repoUrl: "https://github.com/floraphiri/diabetes-prediction",
+    repoUrl: "https://github.com/FloraP277/Machine-Learning",
     snippet: {
       filename: "diabetes_network.py",
       code: [
@@ -61,7 +61,7 @@ const portfolioProjects = [
     summary:
       "A regression project on the Kaggle housing dataset, from missing-value handling and preprocessing through to a tuned Random Forest model.",
     tools: ["Python", "pandas", "Random Forest", "scikit-learn"],
-    repoUrl: "https://github.com/floraphiri/housing-price-prediction",
+    repoUrl: "https://github.com/FloraP277/Machine-Learning",
     snippet: {
       filename: "grid_search.py",
       code: [
@@ -84,7 +84,7 @@ const portfolioProjects = [
     summary:
       "Linear regression implemented with nothing but NumPy, solving the normal equation directly and building the feature matrix by hand to predict car prices.",
     tools: ["Python", "NumPy", "pandas"],
-    repoUrl: "https://github.com/floraphiri/linear-regression-from-scratch",
+    repoUrl: "https://github.com/FloraP277/Machine-Learning",
     snippet: {
       filename: "linear_regression.py",
       code: [
@@ -105,7 +105,7 @@ const portfolioProjects = [
     summary:
       "A set of focused notebooks, each isolating one preprocessing technique on real data: imputation, outlier handling, one-hot encoding, binning, log transforms, and min-max scaling.",
     tools: ["Python", "pandas", "scikit-learn"],
-    repoUrl: "https://github.com/floraphiri/data-preprocessing-toolkit",
+    repoUrl: "https://github.com/FloraP277/Machine-Learning",
     snippet: {
       filename: "imputation.py",
       code: [
@@ -126,7 +126,7 @@ const portfolioProjects = [
     summary:
       "A survey of the classical machine learning toolkit, one notebook per algorithm: KNN, support vector machines, Naive Bayes, ridge and lasso, K-Means, hierarchical clustering, Gaussian mixtures, PCA, and more.",
     tools: ["Python", "scikit-learn", "NumPy", "matplotlib"],
-    repoUrl: "https://github.com/floraphiri/classical-ml-survey",
+    repoUrl: "https://github.com/FloraP277/Machine-Learning",
     snippet: {
       filename: "svm_scaling.py",
       code: [
@@ -152,7 +152,7 @@ const portfolioProjects = [
     summary:
       "A collection of notebooks running SQL and machine learning on Apache Spark, including logistic regression, classification, and confusion matrix evaluation in a distributed environment.",
     tools: ["Databricks", "Apache Spark", "Spark SQL", "PySpark"],
-    repoUrl: "https://github.com/floraphiri/databricks-notebooks",
+    repoUrl: "https://github.com/FloraP277/Databricks",
     snippet: {
       filename: "spark_ingestion.py",
       code: [
@@ -198,7 +198,7 @@ const portfolioProjects = [
     summary:
       "A set of T-SQL solutions written in SQL Server Management Studio, covering joins, aggregations, filtering, and multi-step query problems.",
     tools: ["T-SQL", "SQL Server", "SSMS"],
-    repoUrl: "https://github.com/floraphiri/sql-analysis",
+    repoUrl: "https://github.com/FloraP277/SQL",
     snippet: {
       filename: "top_orders_per_vendor.sql",
       code: [
