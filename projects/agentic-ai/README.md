@@ -8,8 +8,8 @@ This repository contains an end-to-end pipeline for running, evaluating, and ret
 ## Quickstart (local)
 1. Clone the repo
 
-   git clone https://github.com/floraphiri/agentic-ai-pipeline.git
-   cd agentic-ai-pipeline
+   git clone https://github.com/FloraP277/Gen-AI---Agentic-Systems.git
+   cd Gen-AI---Agentic-Systems
 
 2. Copy example environment
 
