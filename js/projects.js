@@ -168,30 +168,6 @@ const portfolioProjects = [
     },
   },
   {
-    slug: "sms-spam-classification",
-    title: "SMS Spam Classification with Spark ML",
-    category: "Big Data",
-    summary:
-      "A spam filter for text messages built entirely in Spark ML on Databricks: a TF-IDF feature pipeline plus a message-length feature, feeding a logistic regression classifier.",
-    tools: ["PySpark", "Spark ML", "Databricks", "TF-IDF"],
-    repoUrl: "https://github.com/floraphiri/sms-spam-classification",
-    snippet: {
-      filename: "spam_pipeline.py",
-      code: [
-        'tokenizer = Tokenizer(inputCol="text", outputCol="token_text")',
-        'stopremove = StopWordsRemover(inputCol="token_text", outputCol="stop_tokens")',
-        'count_vec = CountVectorizer(inputCol="stop_tokens", outputCol="c_vec")',
-        'idf = IDF(inputCol="c_vec", outputCol="tf_idf")',
-        "",
-        "data_prep_pipe = Pipeline(",
-        "    stages=[ham_spam_to_num, tokenizer, stopremove, count_vec, idf, final_feature]",
-        ")",
-        "clean_data = data_prep_pipe.fit(data_renamed).transform(data_renamed)",
-        "training, test = clean_data.randomSplit([0.8, 0.2], seed=12345)",
-      ].join("\n"),
-    },
-  },
-  {
     slug: "sql-analysis",
     title: "Relational Data Analysis in T-SQL",
     category: "SQL",
@@ -246,7 +222,7 @@ const portfolioProjects = [
     summary:
       "A responsive profile card built for a Frontend Mentor challenge with plain HTML and CSS. This portfolio's design grew out of it.",
     tools: ["HTML", "CSS", "Flexbox"],
-    repoUrl: "https://github.com/floraphiri/social-links-profile",
+    repoUrl: "https://github.com/FloraP277/portfolio",
     snippet: {
       filename: "main.css",
       code: [
